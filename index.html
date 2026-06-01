@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOW TO START GETTING PAID TO SPEAK | EVEN IF YOU'RE UNKNOWN</title>
+    <meta name="description" content="Learn how to get paid for speaking engagements without being famous. Discover proven strategies for professionals, entrepreneurs, and experts.">
+    <meta property="og:title" content="HOW TO START GETTING PAID TO SPEAK | EVEN IF YOU'RE UNKNOWN">
+    <meta property="og:description" content="Learn how to get paid for speaking engagements without being famous. Discover proven strategies for professionals, entrepreneurs, and experts.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-workshop.com">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0A0A0A;
+            --gold: #F5B800;
+            --white: #FFFFFF;
+            --gold-light: #FFD700;
+            --gold-dark: #CC9900;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-xl: 0 35px 60px -15px rgba(0, 0, 0, 0.3);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--black);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Loading Animation */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease-out;
+        }
+
+        .loader {
+            width: 80px;
+            height: 80px;
+            border: 4px solid var(--gold);
+            border-top: 4px solid transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Glassmorphism Effect */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            padding: 100px 20px 20px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(245, 184, 0, 0.1) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 4px 20px rgba(245, 184, 0, 0.2);
+        }
+
+        .hero h1 span {
+            display: block;
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 600;
+            color: var(--gold);
+            margin-top: 10px;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2vw, 1.4rem);
+            margin: 30px 0 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, var(--gold), var(--gold-dark));
+            color: var(--black);
+            padding: 18px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(245, 184, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(245, 184, 0, 0.4);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(45deg, var(--gold), var(--gold-light));
+            border-radius: 2px;
+        }
+
+        .highlight {
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        /* Card Styles */
+        .card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+            border-color: rgba(245, 184, 0, 0.2);
+        }
+
+        .card h3 {
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .card p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .module-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .module-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+            border-color: rgba(245, 184, 0, 0.2);
+        }
+
+        .module-card h3 {
+            color: var(--gold);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* Comparison Section */
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .comparison-item {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+        }
+
+        .comparison-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: var(--black);
+            font-weight: bold;
+        }
+
+        /* Pricing Section */
+        .pricing-card {
+            background: linear-gradient(135deg, #0A0A0A, #1A1A1A);
+            border: 2px solid var(--gold);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            max-width: 500px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(245, 184, 0, 0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .price {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--gold);
+            margin: 20px 0;
+            text-shadow: 0 5px 15px rgba(245, 184, 0, 0.3);
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            margin: 15px 0;
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background: var(--glass-bg);
+            padding: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding: 20px;
+            color: rgba(255, 255, 255, 0.8);
+            display: none;
+        }
+
+        .faq-answer.active {
+            display: block;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .testimonial-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .testimonial-quote {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+        /* Sticky WhatsApp Button */
+        .whatsapp-sticky {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            background: linear-gradient(45deg, var(--gold), var(--gold-dark));
+            color: var(--black);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 10px 30px rgba(245, 184, 0, 0.4);
+            animation: float 3s ease-in-out infinite;
+            text-decoration: none;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.6s ease;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 80px 20px 20px;
+            }
+            
+            .hero h1 {
+                font-size: clamp(2rem, 8vw, 3rem);
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+            
+            .modules-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: rgba(245, 184, 0, 0.1);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-element:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+        .floating-element:nth-child(2) { top: 40%; right: 15%; animation-delay: 2s; }
+        .floating-element:nth-child(3) { bottom: 30%; left: 20%; animation-delay: 4s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+
+        /* Counter Animation */
+        .counter {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div class="floating-element"></div>
+    <div class="floating-element"></div>
+    <div class="floating-element"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>HOW TO START GETTING PAID TO SPEAK<br><span>(EVEN IF YOU'RE UNKNOWN)</span></h1>
+            <p>Discover how professionals, entrepreneurs, consultants, trainers, pastors, lecturers, coaches, and experts are turning their knowledge into paid speaking opportunities.</p>
+            <a href="https://chat.whatsapp.com/BLn8iSjavI15iLCS3lEYsA" class="btn-primary">REGISTER NOW</a>
+        </div>
+    </section>
+
+    <!-- Second Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">DO YOU WANT TO LEARN HOW TO MOVE FROM SPEAKING FOR FREE TO SPEAKING FOR A FEE?</h2>
+            <div class="card animate-on-scroll">
+                <p>Have you ever been invited to speak at an event, seminar, church, school, company, or meeting and received nothing for your time?</p>
+                <p>Or perhaps you have valuable knowledge, experience, and expertise but nobody seems willing to pay you for it.</p>
+                <p>You see other speakers getting paid hundreds of thousands or even millions of naira while you wonder:</p>
+                <p><strong>"How did they get there?"</strong></p>
+                <p>The truth may surprise you.</p>
+                <p>Many paid speakers are not necessarily the most talented.</p>
+                <p>They simply understand how the speaking business works.</p>
+                <p>The good news?</p>
+                <p>You can learn it too.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Imagine Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll"><span class="highlight">IMAGINE IF</span> SECTION</h2>
+            <div class="modules-grid">
+                <div class="module-card animate-on-scroll">
+                    <h3>✔ Event organizers started contacting YOU</h3>
+                    <p>Companies invited you to train their staff</p>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>✔ Organizations paid you to share your knowledge</h3>
+                    <p>Your expertise became an additional source of income</p>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>✔ Speaking helped you attract clients, customers, and opportunities</h3>
+                    <p>People saw you as an authority in your field</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshop Introduction -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">INTRODUCING</h2>
+            <div class="card animate-on-scroll">
+                <h3>HOW TO START GETTING PAID TO SPEAK<br>(EVEN IF YOU'RE UNKNOWN)</h3>
+                <p>A practical workshop that reveals how to position yourself, package your expertise, and attract paid speaking opportunities.</p>
+                <p>No guesswork.</p>
+                <p>Just practical strategies you can start using immediately.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Modules -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">COURSE <span class="highlight">MODULES</span></h2>
+            <div class="modules-grid">
+                <div class="module-card animate-on-scroll">
+                    <h3>MODULE 1:<br>WHY PEOPLE GET PAID TO SPEAK</h3>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>MODULE 2:<br>DISCOVER YOUR SPEAKING TOPIC</h3>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>MODULE 3:<br>POSITION YOURSELF AS AN EXPERT</h3>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>MODULE 4:<br>HOW TO FIND SPEAKING OPPORTUNITIES</h3>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>MODULE 5:<br>HOW TO CHARGE FOR YOUR SPEAKING</h3>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>MODULE 6:<br>HOW TO GET YOUR FIRST PAID ENGAGEMENT</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Should Attend -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">WHO SHOULD <span class="highlight">ATTEND</span></h2>
+            <div class="card animate-on-scroll">
+                <ul style="list-style: none; padding: 0;">
+                    <li>✔ Business Owners</li>
+                    <li>✔ Coaches</li>
+                    <li>✔ Consultants</li>
+                    <li>✔ Trainers</li>
+                    <li>✔ Lecturers</li>
+                    <li>✔ Teachers</li>
+                    <li>✔ Pastors</li>
+                    <li>✔ Professionals</li>
+                    <li>✔ Entrepreneurs</li>
+                    <li>✔ Content Creators</li>
+                    <li>✔ Anyone with knowledge, experience, or expertise they want to monetize</li>
+                </ul>
+            </div>
+            
+            <h3 class="section-title animate-on-scroll">WHO SHOULD NOT <span class="highlight">ATTEND</span></h3>
+            <div class="card animate-on-scroll">
+                <ul style="list-style: none; padding: 0;">
+                    <li>✘ People looking for overnight success</li>
+                    <li>✘ People unwilling to take action</li>
+                    <li>✘ People who believe speaking opportunities magically appear</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Makes This Different -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">WHAT MAKES THIS <span class="highlight">DIFFERENT</span></h2>
+            <p style="text-align: center; margin-bottom: 40px; font-size: 1.2rem;">Most public speaking trainings teach you how to speak.</p>
+            <p style="text-align: center; font-size: 1.8rem; font-weight: 700; color: var(--gold); margin-bottom: 40px;">This workshop teaches you how to get <span class="highlight">PAID</span> to speak.</p>
+            
+            <div class="comparison">
+                <div class="comparison-item animate-on-scroll">
+                    <div class="comparison-icon">✓</div>
+                    <div>
+                        <h3>Positioning</h3>
+                        <p>How to position yourself as a sought-after expert</p>
+                    </div>
+                </div>
+                <div class="comparison-item animate-on-scroll">
+                    <div class="comparison-icon">✓</div>
+                    <div>
+                        <h3>Marketing</h3>
+                        <p>Strategies to market your speaking services</p>
+                    </div>
+                </div>
+                <div class="comparison-item animate-on-scroll">
+                    <div class="comparison-icon">✓</div>
+                    <div>
+                        <h3>Opportunities</h3>
+                        <p>Where and how to find speaking opportunities</p>
+                    </div>
+                </div>
+                <div class="comparison-item animate-on-scroll">
+                    <div class="comparison-icon">✓</div>
+                    <div>
+                        <h3>Pricing</h3>
+                        <p>How to price your speaking engagements</p>
+                    </div>
+                </div>
+                <div class="comparison-item animate-on-scroll">
+                    <div class="comparison-icon">✓</div>
+                    <div>
+                        <h3>Systems</h3>
+                        <p>Build systems to scale your speaking business</p>
+                    </div>
+                </div>
+                <div class="comparison-item animate-on-scroll">
+                    <div class="comparison-icon">✓</div>
+                    <div>
+                        <h3>Strategies</h3>
+                        <p>Proven strategies that work in Nigeria</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonuses -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">EXCLUSIVE <span class="highlight">BONUSES</span></h2>
+            <div class="modules-grid">
+                <div class="module-card animate-on-scroll">
+                    <h3>BONUS 1:<br>SPEAKER'S TOOLKIT</h3>
+                    <p>Templates, scripts, and resources to accelerate your speaking career</p>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>BONUS 2:<br>NETWORKING STRATEGIES</h3>
+                    <p>How to build relationships with event organizers and decision makers</p>
+                </div>
+                <div class="module-card animate-on-scroll">
+                    <h3>BONUS 3:<br>MARKETING BLUEPRINT</h3>
+                    <p>Step-by-step marketing plan to promote your speaking services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">INVESTMENT <span class="highlight">DETAILS</span></h2>
+            <div class="pricing-card animate-on-scroll">
+                <h3>Workshop Fee:</h3>
+                <div class="price">₦25,000</div>
+                <p>Considering that one paid speaking engagement could earn far more than the cost of this workshop, the return on investment can be significant.</p>
+                <a href="https://chat.whatsapp.com/BLn8iSjavI15iLCS3lEYsA" class="btn-primary" style="margin-top: 20px;">REGISTER NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Details -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">EVENT <span class="highlight">DETAILS</span></h2>
+            <div class="card animate-on-scroll">
+                <h3>Date:</h3>
+                <p>Sunday June 29th</p>
+                
+                <h3>Time:</h3>
+                <p>8 PM</p>
+                
+                <h3>Venue:</h3>
+                <p>Online</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Limited Seats -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">LIMITED <span class="highlight">SEATS</span></h2>
+            <div class="card animate-on-scroll">
+                <p>To ensure participants receive quality support and interaction, registration is limited.</p>
+                <p>Once all seats are filled, registration closes.</p>
+                <p><strong>Don't miss this opportunity!</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section">
+        <div class="container">
+            <div class="card animate-on-scroll">
+                <h2 style="text-align: center; font-size: 2rem; margin-bottom: 30px;">
+                    YOUR KNOWLEDGE HAS VALUE.<br>
+                    YOUR EXPERIENCE HAS VALUE.<br>
+                    YOUR STORY HAS VALUE.
+                </h2>
+                <p style="text-align: center; font-size: 1.2rem; margin-bottom: 30px;">The question is:</p>
+                <p style="text-align: center; font-size: 1.5rem; color: var(--gold); font-weight: 600; margin-bottom: 40px;">Will you continue giving it away for free? Or will you learn how to turn it into paid speaking opportunities?</p>
+                <div style="text-align: center;">
+                    <a href="https://chat.whatsapp.com/BLn8iSjavI15iLCS3lEYsA" class="btn-primary">YES! I WANT TO START GETTING PAID TO SPEAK</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">FREQUENTLY ASKED <span class="highlight">QUESTIONS</span></h2>
+            <div class="faq-container">
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Is this workshop suitable for beginners?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, absolutely! This workshop is designed for anyone who has knowledge, experience, or expertise to share, regardless of your current level of recognition.
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Will I get immediate results?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        While results vary based on individual effort and application, many participants report receiving their first paid speaking opportunity within 30-90 days of implementing the strategies.
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Is this workshop only for Nigerians?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        While the examples and case studies are tailored to the Nigerian market, the fundamental principles apply globally. Non-Nigerian participants are welcome.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">SUCCESS <span class="highlight">STORIES</span></h2>
+            <div class="testimonials">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-quote">"This workshop completely transformed my approach to speaking. Within 2 months, I had 3 paid engagements lined up!"</div>
+                    <div class="testimonial-author">- Sarah O., Lagos</div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-quote">"I was skeptical at first, but the practical strategies worked exactly as promised. My speaking income increased by 300% in the first quarter."</div>
+                    <div class="testimonial-author">- Michael T., Abuja</div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-quote">"As someone with zero speaking experience, I thought this was impossible. Now I'm earning good money sharing my expertise."</div>
+                    <div class="testimonial-author">- Grace M., Port Harcourt</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: var(--glass-bg); border-top: 1px solid var(--glass-border); padding: 40px 0; text-align: center; margin-top: 100px;">
+        <div class="container">
+            <p>&copy; 2026 Premium Speaking Academy. All rights reserved.</p>
+            <p>Designed for serious professionals ready to monetize their expertise.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://chat.whatsapp.com/BLn8iSjavI15iLCS3lEYsA" class="whatsapp-sticky" target="_blank">💬</a>
+
+    <script>
+        // Loading overlay removal
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('loadingOverlay').style.opacity = '0';
+                setTimeout(function() {
+                    document.getElementById('loadingOverlay').style.display = 'none';
+                }, 500);
+            }, 2000);
+        });
+
+        // Scroll animations
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+
+        // FAQ toggle
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const span = element.querySelector('span');
+            
+            if (answer.classList.contains('active')) {
+                answer.classList.remove('active');
+                span.textContent = '+';
+            } else {
+                // Close all other FAQs
+                document.querySelectorAll('.faq-answer').forEach(ans => {
+                    ans.classList.remove('active');
+                });
+                document.querySelectorAll('.faq-question span').forEach(span => {
+                    span.textContent = '+';
+                });
+                
+                answer.classList.add('active');
+                span.textContent = '-';
+            }
+        }
+
+        // Counter animation
+        function animateCounter(element, target, duration) {
+            let current = 0;
+            const increment = target / (duration / 16);
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    clearInterval(timer);
+                    element.textContent = target.toLocaleString();
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        }
+
+        // Initialize counters when they come into view
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.getAttribute('data-target'));
+                    animateCounter(entry.target, target, 2000);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe counter elements
+        document.querySelectorAll('.counter').forEach(counter => {
+            counterObserver.observe(counter);
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll event listener for parallax effect
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const rate = scrolled * -0.5;
+            document.querySelector('.hero').style.backgroundPositionY = rate + 'px';
+        });
+
+        // Add hover effects for better UX
+        document.querySelectorAll('.btn-primary').forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-3px)';
+            });
+            button.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Add click tracking for analytics (optional)
+        document.querySelectorAll('a[href^="https://chat.whatsapp.com/"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                console.log('WhatsApp link clicked:', this.href);
+                // Here you could add analytics tracking
+            });
+        });
+    </script>
+</body>
+</html>
